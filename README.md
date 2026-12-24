@@ -30,7 +30,7 @@ const response = await ai.models.generateContent({
 
 ## 🛠️ Stack Tecnológico
 * **Frontend & Backend:** Next.js (App Router), TypeScript y Tailwind CSS.
-* **Inteligencia Artificial:** Google Gen AI SDK (`@google/genai`) conectado a **Gemini Enterprise Agent Platform (Vertex AI)** usando autenticación segura sin API Keys (`vertexai: true` + ADC / Cuenta de Servicio)[cite: 5].
+* **Inteligencia Artificial:** Google Gen AI SDK (`@google/genai`) conectado a **Gemini Enterprise Agent Platform (Vertex AI)** usando autenticación segura sin API Keys (`vertexai: true` + ADC / Cuenta de Servicio).
 * **Base de datos:** Google Cloud Firestore (modo Native).
 * **Despliegue y Contenedores:** Google Cloud Run con `Dockerfile`.
 * **Entorno de desarrollo:** Google Antigravity IDE y MCP (Model Context Protocol).
@@ -49,12 +49,12 @@ const response = await ai.models.generateContent({
    ```bash
    npm install
 
-1. Autentícate con Google Cloud (Application Default Credentials) para usar Gemini y Firestore sin API keys estáticas:
+2. Autentícate con Google Cloud (Application Default Credentials) para usar Gemini y Firestore sin API keys estáticas:
    ```bash
    gcloud auth application-default login
 
-2. Crea un archivo .env.local (excluido en .gitignore) con tu Project ID y modelo.
-3. Inicia el servidor de desarrollo:
+3. Crea un archivo .env.local (excluido en .gitignore) con tu Project ID y modelo.
+4. Inicia el servidor de desarrollo:
    ```bash
    npm run dev
    ```
